@@ -1,0 +1,7 @@
+Track: We Wish you a Merry Christmas
+Artist: Kevin MacLeod (incompetech.com)
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+License URL: https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:We_Wish_you_a_Merry_Christmas_(ISRC_USUAN1100369).mp3
+Original download: https://incompetech.com/music/royalty-free/mp3-royaltyfree/We%20Wish%20You.mp3
+Modifications: None. The original recording is played at the app's configured volume and looped.
